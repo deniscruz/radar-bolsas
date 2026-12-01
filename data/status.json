@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-30T08:32:20.460Z",
+  "generatedAt": "2026-12-01T02:18:15.816Z",
   "items": {
     "mit-financial-aid-massachusetts-institute-of-technology": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "280061c2f013474f47c10c37fb9d232be3d5e57c73331684de6194293614ee49",
-      "changedAt": "2026-11-27T21:22:37.969Z",
+      "hash": "dcf35734eb1bd6a4c18e9076d721abb45f08fca8709adbb764974a30b6036a64",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "harvard-college-financial-aid-harvard-university": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -28,20 +28,20 @@
       "state": null
     },
     "yale-financial-aid-yale-university": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "3cc1fab7215d60375af7e4a7263992b21452c843152f4f87017b945497ce3cc3",
-      "changedAt": "2026-11-04T19:49:07.795Z",
+      "hash": "c666de32ae7407045b0c165e1a8ebbc5e77673220a0e23bb7adc66710adda78a",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "knight-hennessy-scholars-stanford-university": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -54,7 +54,7 @@
       "state": null
     },
     "princeton-financial-aid-princeton-university": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -67,7 +67,7 @@
       "state": null
     },
     "dartmouth-financial-aid-dartmouth-college": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -80,7 +80,7 @@
       "state": null
     },
     "trustee-presidential-scholarships-university-of-southern-cal": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -100,14 +100,14 @@
       "state": null
     },
     "dean-s-honor-scholarship-tulane-university": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 403,
       "link": "blocked",
       "error": "HTTP 403",
       "failures": 0
     },
     "amherst-college-financial-aid-amherst-college": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -120,7 +120,7 @@
       "state": null
     },
     "cornelius-vanderbilt-ingram-scholarships-vanderbilt-universi": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -140,20 +140,20 @@
       "state": null
     },
     "karsh-international-scholarship-duke-university": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "ab5d2a53b3ea8bee59e4231a97855ac49d969ab26b42361da5af6c67f5bdf384",
-      "changedAt": "2026-11-30T08:32:20.460Z",
+      "hash": "d5774731978a67c878caa1cc6743b3bab1240175a15c124c74605c233e28b05d",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "emory-scholars-emory-university": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -166,7 +166,7 @@
       "state": null
     },
     "morehead-cain-scholarship-unc-chapel-hill": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -179,20 +179,20 @@
       "state": null
     },
     "robertson-scholars-leadership-program-duke-unc-chapel-hill": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "210bee3a17940c28fd58da4f319234bd066c40284b832b208998e7d88d99e807",
-      "changedAt": "2026-11-30T08:32:20.460Z",
+      "hash": "0997cb4c9f967116e09e7269ec605a6f9daa6a7ce25f117c49e494f07e1a1bf1",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "trustee-scholarship-boston-university": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -205,7 +205,7 @@
       "state": null
     },
     "fulbright-comissao-fulbright-brasil-governo-dos-eua-brasil": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -218,20 +218,20 @@
       "state": null
     },
     "bolsas-instituto-ling-instituto-ling": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "de38aa37668d819ac70424c8d2238d7a5b240e1f5327442dd6eab1f0e58f0cf2",
-      "changedAt": "2026-11-30T08:32:20.460Z",
+      "hash": "3e0af713912c8a97437da5fbf002d7de3eb41f760d5b19d91b3d70f1677fb215",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "educationusa-opportunity-funds-departamento-de-estado-dos-eu": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "error": null,
@@ -244,7 +244,7 @@
       "state": null
     },
     "joint-japan-world-bank-graduate-scholarship-banco-mundial": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -257,7 +257,7 @@
       "state": null
     },
     "lideres-estudar-fundacao-estudar": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -270,7 +270,7 @@
       "state": null
     },
     "hubert-h-humphrey-fellowship-governo-dos-eua": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -283,14 +283,14 @@
       "state": null
     },
     "aauw-international-fellowships-american-association-of-unive": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 403,
       "link": "blocked",
       "error": "HTTP 403",
       "failures": 0
     },
     "p-e-o-international-peace-scholarship-p-e-o-international": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -303,14 +303,14 @@
       "state": null
     },
     "rotary-foundation-global-grant-rotary-international": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 429,
       "link": "blocked",
       "error": "HTTP 429",
       "failures": 0
     },
     "oas-academic-scholarship-program-organizacao-dos-estados-ame": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 403,
       "link": "blocked",
       "failures": 0,
@@ -330,7 +330,7 @@
       "state": null
     },
     "lemann-fellowship-fundacao-lemann": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -343,7 +343,7 @@
       "state": null
     },
     "stamps-scholars-stamps-foundation-universidades-parceiras": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -356,7 +356,7 @@
       "state": null
     },
     "generation-google-scholarship-google": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -369,33 +369,33 @@
       "state": null
     },
     "amelia-earhart-fellowship-zonta-international": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "76dfa7577b4f25ae8439a4d1f83dd9a136443d1ea84ff6749dcc61d0fc438b40",
-      "changedAt": "2026-11-06T19:27:46.881Z",
+      "hash": "1f304221aea84adab5b7c2e961a3e37f45ae32b8daa040e54862bc151bb4e72f",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "mastercard-foundation-scholars-program-mastercard-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "a39d45db72bc90296bbe4de8e86bd27e5a7983f9d83e7b85fb2b371ed81f7927",
-      "changedAt": "2026-11-26T21:38:17.518Z",
+      "hash": "875e0d76e04594c1e13de1b5a010e020138ac20912439a8465dd22fc0bb844ee",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "aga-khan-foundation-international-scholarship-aga-khan-found": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -408,7 +408,7 @@
       "state": null
     },
     "the-gates-scholarship-gates-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -421,7 +421,7 @@
       "state": null
     },
     "paul-daisy-soros-fellowships-for-new-americans-paul-daisy-so": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -434,7 +434,7 @@
       "state": null
     },
     "coca-cola-scholars-program-coca-cola-scholars-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -447,7 +447,7 @@
       "state": null
     },
     "questbridge-national-college-match-questbridge": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -460,7 +460,7 @@
       "state": null
     },
     "dell-scholars-michael-susan-dell-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -473,23 +473,23 @@
       "state": null
     },
     "jack-kent-cooke-college-scholarship-jack-kent-cooke-foundati": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "10b8c68e7353cb17ed00b6faf644a6cd5c95f90f617ff101a1196c7ae28aefed",
-      "changedAt": "2026-11-30T08:32:20.460Z",
+      "hash": "ccf71bfd2ddba4c77905db868ead51df870cdcb5a4e2c1e98e8ff23ab179f489",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "doutorado-pleno-no-exterior-capes": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 0,
       "link": "error",
-      "failures": 2,
+      "failures": 3,
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "hash": "073ff49706ab1dc421cc8081896736321670ae157075e6fb9bc03797bdec18ee",
       "changedAt": "2026-11-28T20:11:20.086Z",
@@ -499,7 +499,7 @@
       "state": null
     },
     "hispanic-scholarship-fund-hsf": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -512,7 +512,7 @@
       "state": null
     },
     "davidson-fellows-davidson-institute": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -532,7 +532,7 @@
       "state": null
     },
     "point-foundation-scholarship-point-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -545,14 +545,14 @@
       "state": null
     },
     "cameron-impact-scholarship-bryan-cameron-education-foundatio": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 403,
       "link": "blocked",
       "error": "HTTP 403",
       "failures": 0
     },
     "elks-most-valuable-student-elks-national-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -565,7 +565,7 @@
       "state": null
     },
     "horatio-alger-national-scholarship-horatio-alger-association": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -578,33 +578,33 @@
       "state": null
     },
     "american-indian-college-fund-american-indian-college-fund": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "a6ba48b5d2e79df0f90c5dadf0fb8056147ebb20e5ae77d94868a56041763538",
-      "changedAt": "2026-11-25T21:45:20.334Z",
+      "hash": "7535a2fdd3cf12df8b64b711f0d13795522d4e60154f4dd64687bb86f0415b90",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "uncf-scholarships-united-negro-college-fund": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "ec52020e3f08813579e4c6128cda5acbb9719fc5009e007dde36d3c0feb0db43",
-      "changedAt": "2026-11-21T07:15:52.144Z",
+      "hash": "89289fc8440613fa9535e94d6ca15f6a4c274ff692317ae0bb800cdd1e3734f6",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "burger-king-scholars-burger-king-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -617,10 +617,10 @@
       "state": null
     },
     "nsf-graduate-research-fellowship-national-science-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 0,
       "link": "error",
-      "failures": 16,
+      "failures": 17,
       "error": "UND_ERR_SOCKET",
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "changedAt": "2026-10-31T12:39:36.609Z",
@@ -630,7 +630,7 @@
       "state": null
     },
     "goldwater-scholarship-barry-goldwater-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -643,7 +643,7 @@
       "state": null
     },
     "truman-scholarship-harry-s-truman-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -656,7 +656,7 @@
       "state": null
     },
     "hertz-fellowship-fannie-and-john-hertz-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -676,7 +676,7 @@
       "state": null
     },
     "smart-scholarship-departamento-de-defesa-dos-eua": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -689,10 +689,10 @@
       "state": null
     },
     "ron-brown-scholar-program-cap-charitable-foundation": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 0,
       "link": "error",
-      "failures": 16,
+      "failures": 17,
       "error": "UND_ERR_SOCKET",
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "changedAt": "2026-10-31T12:39:36.609Z",
@@ -702,20 +702,20 @@
       "state": null
     },
     "apia-scholars-apia-scholars": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
       "error": null,
-      "hash": "d8bb5f173f4242e5d0646324b5fbfd6238d018582331e8de7fc52a444396ed56",
-      "changedAt": "2026-11-30T08:32:20.460Z",
+      "hash": "046248ca9f0f600afacc4067517015618ac3bbd81f2c4951142c3e249398cc0a",
+      "changedAt": "2026-12-01T02:18:15.816Z",
       "pageDeadline": null,
       "ai": null,
       "confirmed": null,
       "state": null
     },
     "swe-scholarships-society-of-women-engineers": {
-      "checkedAt": "2026-11-30T08:32:20.460Z",
+      "checkedAt": "2026-12-01T02:18:15.816Z",
       "http": 200,
       "link": "ok",
       "failures": 0,
@@ -740,7 +740,7 @@
     "ok": 47,
     "blocked": 5,
     "broken": 3,
-    "changed": 6,
+    "changed": 11,
     "confirmed": 5,
     "ai": 0,
     "aiEnabled": false
